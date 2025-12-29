@@ -1,0 +1,202 @@
+Theme Name: “Clinical Precision × Modern Science”
+
+Mood:
+Clean • Scientific • Premium • Trust-driven • Slightly futuristic
+
+Visual Inspiration:
+
+Molecular structures
+
+Soft gradients
+
+Abstract medical shapes
+
+Light motion (not flashy)
+
+✅ REPLIT AI PROMPT (VISUAL-FIRST VERSION)
+
+Build a visually rich, modern pharmaceutical showcase website for the brand “Genvica Pharmaceuticals”.
+
+This website must feel like a global pharma company, not a basic catalog.
+
+🎨 Branding & Visual Style
+
+Extract primary & secondary colors from the provided logo
+
+Build a soft gradient system using those colors
+
+Backgrounds:
+
+White / off-white base
+
+Subtle abstract medical patterns
+
+Accent visuals:
+
+Molecule lines
+
+DNA curves
+
+Circular scientific shapes
+
+Use glassmorphism lightly (very subtle)
+
+🖋 Typography
+
+Headings: Poppins / Montserrat / Inter (600–700 weight)
+
+Body: Inter / Open Sans
+
+Large headline sizes for hero impact
+
+🏠 HERO SECTION (VISUAL FOCUS)
+
+Hero must feel premium and cinematic
+
+Layout:
+
+Left:
+
+“Genvica Pharmaceuticals”
+
+Tagline (example):
+
+“Science-Driven Healthcare Solutions”
+
+CTA button:
+
+“Explore Our Brands”
+
+Right:
+
+Abstract pharma visual:
+
+Molecule animation
+
+Floating medical shapes
+
+Soft gradient or SVG art
+
+Add:
+
+Subtle floating animation
+
+Parallax or slow motion on scroll
+
+🧬 BRAND SHOWCASE SECTION (NOT BORING)
+
+Section title:
+“Our Pharmaceutical Brands”
+
+Brand cards:
+
+Glass-style cards
+
+Gradient border on hover
+
+Soft shadow
+
+Each card:
+
+Brand logo / name
+
+Short one-line descriptor
+
+Hover animation:
+
+Slight lift
+
+Glow or outline
+
+Clicking opens:
+/brands/[brand-name]
+
+🧪 BRAND PRODUCT PAGE (VISUAL BUT CLEAN)
+
+Top section:
+
+Brand banner with gradient background
+
+Brand name large & bold
+
+Product grid:
+
+Cards with:
+
+Product name
+
+Strength
+
+Category
+
+Card style:
+
+Rounded
+
+Soft depth
+
+Clean pharma icons
+
+Optional:
+
+Category filter pills (Tablet / Syrup / Injection)
+
+🌊 SCROLL EXPERIENCE
+
+Smooth scroll
+
+Section fade-in
+
+Micro-animations (opacity, translate-y)
+
+No heavy motion
+
+📱 RESPONSIVE & POLISHED
+
+Mobile-first layout
+
+Touch-friendly cards
+
+Clean spacing on all devices
+
+⚙️ TECH & STRUCTURE
+
+Frontend-only
+
+Brand → product data via JSON
+
+SEO-friendly markup
+
+Component-based layout
+
+❌ DO NOT ADD
+
+No cart
+
+No pricing
+
+No payment
+
+No login
+
+No prescriptions
+
+✨ UI QUALITY BAR
+
+Think:
+
+“This could belong to a ₹500-crore pharma company.”
+
+Not:
+
+“Local medical store website.”
+
+🔥 OPTIONAL VISUAL ENHANCEMENTS (IF POSSIBLE)
+
+SVG molecule background
+
+Gradient mesh overlay
+
+Hover glow effect
+
+Section separators using curves or waves
